@@ -1,0 +1,64 @@
+.hero {
+  background-image: linear-gradient(to right, #4248bd, #2b6cd4);
+  height: 800px;
+  display: flex;
+}
+
+.hero .text {
+  width: 50%;
+ display: flex;
+    color: aliceblue;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    padding-left: 50px;
+    text-align: start;
+}
+.hero .text p {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+.hero .text span {
+  color: #fb8516 !important;
+}
+.hero h6 {
+  font-size: 4.0625rem;
+  margin: 20px 0 0;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+.hero .text .tail {
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  gap: 60px;
+}
+.hero .text .tail button {
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #fb8516;
+  color: #ffffff;
+  font-size: 17px;
+  text-align: center;
+  border: 0;
+  border-radius: 7px;
+  padding: 15px 40px;
+  align-self: flex-start;
+}
+.hero .text .tail button:hover {
+  background-color: #d5d4d4;
+  color: #4248bd;
+}
+.hero .text .tail p {
+  font-size: 1rem;
+  line-height: 1.8;
+  font-weight: 500;
+}
+.hero-img {
+  width: 50%;
+  min-height: 574px;
+  background-image: url("/public/hosting-min.png");
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
