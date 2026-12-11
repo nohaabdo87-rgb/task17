@@ -1,0 +1,24 @@
+.plans{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.plans h1{
+    text-align: center;
+}
+.cards{
+    color: #111111;
+    background-color: #ffffff;
+     min-height: 558px;
+        display: flex;
+    
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    flex-wrap: wrap;
+
+     
+}
+
+

@@ -1,0 +1,29 @@
+
+
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 25px;
+    background-color: #fb8516;
+    gap: 10px;
+    width: calc((100% - 30px) / 4 );
+}
+
+.card h4{
+    font-size: 1.5rem;
+    color:#ffffff;
+    margin: 31px 0 0;
+}
+.card p{
+    font-size: 1.5rem;
+    color: gainsboro;
+    margin: 30px  0;
+}
+
+
+
+
+
